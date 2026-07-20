@@ -31,3 +31,34 @@ window.addEventListener("scroll", function () {
     }
 
 });
+
+// ================= CONTACT FORM (MAILTO) =================
+
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function (e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const project = document.getElementById("project").value;
+    const message = document.getElementById("message").value;
+
+    const subject = encodeURIComponent("New Consultation Request");
+
+    const body = encodeURIComponent(
+`Name: ${name}
+
+Email: ${email}
+
+Project Type: ${project}
+
+Project Details:
+${message}`
+    );
+
+    window.location.href =
+        `mailto:suciconstructions@gmail.com?subject=${subject}&body=${body}`;
+
+});

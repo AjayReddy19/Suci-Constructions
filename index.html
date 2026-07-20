@@ -902,7 +902,7 @@
 
         <div class="row g-5">
 
-            <!-- Contact Information -->
+            <!-- ================= Contact Information ================= -->
 
             <div class="col-lg-5">
 
@@ -914,7 +914,7 @@
 
                     <!-- Phone -->
 
-                    <div class="contact-item">
+                    <div class="contact-item mb-4">
 
                         <i class="bi bi-telephone-fill"></i>
 
@@ -932,7 +932,7 @@
 
                     <!-- Email -->
 
-                    <div class="contact-item">
+                    <div class="contact-item mb-4">
 
                         <i class="bi bi-envelope-fill"></i>
 
@@ -958,7 +958,7 @@
 
                             <h5>Office Address</h5>
 
-                            <p>
+                            <p class="mb-0">
                                 2-4-216, Road No. 9A,<br>
                                 Snehapuri Colony,<br>
                                 New Nagole,<br>
@@ -970,14 +970,13 @@
 
                     </div>
 
-                    <!-- WhatsApp -->
+                    <!-- WhatsApp Button -->
 
                     <a href="https://wa.me/917386858421"
                        target="_blank"
                        class="btn btn-success btn-lg mt-4">
 
-                        <i class="bi bi-whatsapp"></i>
-
+                        <i class="bi bi-whatsapp me-2"></i>
                         WhatsApp Us
 
                     </a>
@@ -986,7 +985,7 @@
 
             </div>
 
-            <!-- Contact Form -->
+            <!-- ================= Contact Form ================= -->
 
             <div class="col-lg-7">
 
@@ -996,7 +995,7 @@
                         Request a Free Consultation
                     </h3>
 
-                    <form>
+                    <form id="contactForm">
 
                         <div class="row">
 
@@ -1004,6 +1003,7 @@
 
                                 <input
                                     type="text"
+                                    id="name"
                                     class="form-control"
                                     placeholder="Full Name"
                                     required>
@@ -1014,6 +1014,7 @@
 
                                 <input
                                     type="email"
+                                    id="email"
                                     class="form-control"
                                     placeholder="Email Address"
                                     required>
@@ -1024,17 +1025,21 @@
 
                         <input
                             type="text"
+                            id="project"
                             class="form-control mb-3"
                             placeholder="Project Type"
                             required>
 
                         <textarea
+                            id="message"
                             rows="6"
                             class="form-control mb-4"
                             placeholder="Tell us about your project requirements..."
                             required></textarea>
 
-                        <button type="submit" class="btn btn-warning btn-lg">
+                        <button
+                            type="submit"
+                            class="btn btn-warning btn-lg">
 
                             Submit Inquiry
 
